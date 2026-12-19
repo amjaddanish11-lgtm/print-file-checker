@@ -1,0 +1,1772 @@
+{
+ "business-cards": {
+  "name": "Business Cards",
+  "noun": "card",
+  "default_trim": [
+   3.5,
+   2
+  ],
+  "bleeds": [
+   0.0625,
+   0.125
+  ],
+  "safety": 0.0625,
+  "safety_recommended": 0.125,
+  "corner_radius": 0.25,
+  "min_dpi": 300,
+  "blurry_dpi": 150,
+  "rules": [
+   [
+    "Finished size",
+    "3.5\" x 2\" (also 3.5\" x 1.75\" and 3.5\" x 1.5\" on Coated stocks). Horizontal or vertical."
+   ],
+   [
+    "File size with bleed",
+    "3.625\" x 2.125\" (1/16\" bleed on every side). 3.75\" x 2.25\" (1/8\" bleed on every side) is also accepted."
+   ],
+   [
+    "Bleed",
+    "Backgrounds, photos and colour that touch the edge must run past the cut line to the end of the bleed, or a thin white edge can show."
+   ],
+   [
+    "Safety line",
+    "Keep all text, logos and important details at least 1/16\" inside the cut line. 1/8\" or more is safer: the more margin the better."
+   ],
+   [
+    "File type",
+    "One print-ready PDF. 1-sided = 1 page. 2-sided = 2 pages (page 1 front, page 2 back). All pages the same size and the right way up."
+   ],
+   [
+    "Colour",
+    "CMYK only. RGB colours are converted and can shift, especially bright blues and greens."
+   ],
+   [
+    "Resolution",
+    "Photos and images at 300 dpi at their printed size."
+   ],
+   [
+    "Fonts",
+    "Embed all fonts, or convert text to outlines."
+   ],
+   [
+    "Black",
+    "Text: 100% black only (C0 M0 Y0 K100). Large black areas: rich black C30 M20 Y20 K100. Never heavier builds like C60 M60 Y60 K100."
+   ],
+   [
+    "White text on dark",
+    "At least 8 pt text and 0.75 pt lines."
+   ],
+   [
+    "Borders",
+    "Avoid borders close to the edge: cutting can move a few hundredths of an inch, so a thin border can look off-centre."
+   ],
+   [
+    "Rounded corners",
+    "1/4\" radius. Keep important details clear of the corners."
+   ],
+   [
+    "Before you send",
+    "Delete template guides, hidden layers and anything not meant to print. Export without crop marks."
+   ]
+  ],
+  "guide_vertical": true
+ },
+ "postcards": {
+  "name": "Postcards",
+  "noun": "postcard",
+  "default_trim": [
+   6,
+   4
+  ],
+  "bleeds": [
+   0.0625,
+   0.125
+  ],
+  "safety": 0.0625,
+  "min_dpi": 300,
+  "blurry_dpi": 150,
+  "rules": [
+   [
+    "Finished size",
+    "As picked above (for example 4\" x 6\"). Horizontal or vertical."
+   ],
+   [
+    "File size with bleed",
+    "The finished size plus 1/16\" bleed on every side (1/8\" per side is also accepted)."
+   ],
+   [
+    "Bleed",
+    "Backgrounds, photos and colour that touch the edge must run past the cut line to the end of the bleed, or a thin white edge can show."
+   ],
+   [
+    "Safety line",
+    "Keep all text, logos and important details at least 1/16\" inside the cut line. More margin is safer."
+   ],
+   [
+    "File type",
+    "One print-ready PDF. 1-sided = 1 page. 2-sided = 2 pages (page 1 front, page 2 back). All pages the same size and the right way up."
+   ],
+   [
+    "Colour",
+    "CMYK only. RGB colours are converted and can shift, especially bright blues and greens."
+   ],
+   [
+    "Resolution",
+    "Photos and images at 300 dpi at their printed size."
+   ],
+   [
+    "Fonts",
+    "Embed all fonts, or convert text to outlines."
+   ],
+   [
+    "Black",
+    "Text: 100% black only (C0 M0 Y0 K100). Large black areas: rich black C30 M20 Y20 K100."
+   ],
+   [
+    "Before you send",
+    "Delete template guides, hidden layers and anything not meant to print. Export without crop marks."
+   ]
+  ]
+ },
+ "flyers": {
+  "name": "Flyers",
+  "noun": "flyer",
+  "default_trim": [
+   8.5,
+   11
+  ],
+  "bleeds": [
+   0.0625,
+   0.125
+  ],
+  "safety": 0.0625,
+  "min_dpi": 300,
+  "blurry_dpi": 150,
+  "rules": [
+   [
+    "Finished size",
+    "As picked above (for example 8.5\" x 11\"). Horizontal or vertical."
+   ],
+   [
+    "File size with bleed",
+    "The finished size plus 1/16\" bleed on every side (1/8\" per side is also accepted)."
+   ],
+   [
+    "Bleed",
+    "Backgrounds, photos and colour that touch the edge must run past the cut line to the end of the bleed, or a thin white edge can show."
+   ],
+   [
+    "Safety line",
+    "Keep all text, logos and important details at least 1/16\" inside the cut line. More margin is safer."
+   ],
+   [
+    "File type",
+    "One print-ready PDF. 1-sided = 1 page. 2-sided = 2 pages (page 1 front, page 2 back). All pages the same size and the right way up."
+   ],
+   [
+    "Colour",
+    "CMYK only. RGB colours are converted and can shift, especially bright blues and greens."
+   ],
+   [
+    "Resolution",
+    "Photos and images at 300 dpi at their printed size."
+   ],
+   [
+    "Fonts",
+    "Embed all fonts, or convert text to outlines."
+   ],
+   [
+    "Black",
+    "Text: 100% black only (C0 M0 Y0 K100). Large black areas: rich black C30 M20 Y20 K100."
+   ],
+   [
+    "Before you send",
+    "Delete template guides, hidden layers and anything not meant to print. Export without crop marks."
+   ]
+  ]
+ },
+ "tear-cards": {
+  "name": "Tear Cards",
+  "noun": "tear card",
+  "default_trim": [
+   8.5,
+   3.5
+  ],
+  "bleeds": [
+   0.0625,
+   0.125
+  ],
+  "safety": 0.0625,
+  "min_dpi": 300,
+  "blurry_dpi": 150,
+  "rules": [
+   [
+    "Finished size",
+    "As picked above. The perforation is added by us: do not draw it."
+   ],
+   [
+    "File size with bleed",
+    "The finished size plus 1/16\" bleed on every side (1/8\" per side is also accepted)."
+   ],
+   [
+    "Bleed",
+    "Backgrounds, photos and colour that touch the edge must run past the cut line to the end of the bleed, or a thin white edge can show."
+   ],
+   [
+    "Safety line",
+    "Keep all text, logos and important details at least 1/16\" inside the cut line. More margin is safer."
+   ],
+   [
+    "File type",
+    "One print-ready PDF. 1-sided = 1 page. 2-sided = 2 pages (page 1 front, page 2 back). All pages the same size and the right way up."
+   ],
+   [
+    "Colour",
+    "CMYK only. RGB colours are converted and can shift, especially bright blues and greens."
+   ],
+   [
+    "Resolution",
+    "Photos and images at 300 dpi at their printed size."
+   ],
+   [
+    "Fonts",
+    "Embed all fonts, or convert text to outlines."
+   ],
+   [
+    "Black",
+    "Text: 100% black only (C0 M0 Y0 K100). Large black areas: rich black C30 M20 Y20 K100."
+   ],
+   [
+    "Before you send",
+    "Delete template guides, hidden layers and anything not meant to print. Export without crop marks."
+   ]
+  ]
+ },
+ "bookmarks": {
+  "name": "Bookmarks",
+  "noun": "bookmark",
+  "default_trim": [
+   2,
+   8
+  ],
+  "bleeds": [
+   0.0625,
+   0.125
+  ],
+  "safety": 0.0625,
+  "min_dpi": 300,
+  "blurry_dpi": 150,
+  "rules": [
+   [
+    "Finished size",
+    "As picked above."
+   ],
+   [
+    "File size with bleed",
+    "The finished size plus 1/16\" bleed on every side (1/8\" per side is also accepted)."
+   ],
+   [
+    "Bleed",
+    "Backgrounds, photos and colour that touch the edge must run past the cut line to the end of the bleed, or a thin white edge can show."
+   ],
+   [
+    "Safety line",
+    "Keep all text, logos and important details at least 1/16\" inside the cut line. More margin is safer."
+   ],
+   [
+    "File type",
+    "One print-ready PDF. 1-sided = 1 page. 2-sided = 2 pages (page 1 front, page 2 back). All pages the same size and the right way up."
+   ],
+   [
+    "Colour",
+    "CMYK only. RGB colours are converted and can shift, especially bright blues and greens."
+   ],
+   [
+    "Resolution",
+    "Photos and images at 300 dpi at their printed size."
+   ],
+   [
+    "Fonts",
+    "Embed all fonts, or convert text to outlines."
+   ],
+   [
+    "Black",
+    "Text: 100% black only (C0 M0 Y0 K100). Large black areas: rich black C30 M20 Y20 K100."
+   ],
+   [
+    "Before you send",
+    "Delete template guides, hidden layers and anything not meant to print. Export without crop marks."
+   ]
+  ]
+ },
+ "letterhead": {
+  "name": "Letterhead",
+  "noun": "letterhead",
+  "default_trim": [
+   8.5,
+   11
+  ],
+  "bleeds": [
+   0.0625,
+   0.125
+  ],
+  "safety": 0.0625,
+  "min_dpi": 300,
+  "blurry_dpi": 150,
+  "rules": [
+   [
+    "Finished size",
+    "8.5\" x 11\"."
+   ],
+   [
+    "File size with bleed",
+    "The finished size plus 1/16\" bleed on every side (1/8\" per side is also accepted)."
+   ],
+   [
+    "Bleed",
+    "Backgrounds, photos and colour that touch the edge must run past the cut line to the end of the bleed, or a thin white edge can show."
+   ],
+   [
+    "Safety line",
+    "Keep all text, logos and important details at least 1/16\" inside the cut line. More margin is safer."
+   ],
+   [
+    "File type",
+    "One print-ready PDF. 1-sided = 1 page. 2-sided = 2 pages (page 1 front, page 2 back). All pages the same size and the right way up."
+   ],
+   [
+    "Colour",
+    "CMYK only. RGB colours are converted and can shift, especially bright blues and greens."
+   ],
+   [
+    "Resolution",
+    "Photos and images at 300 dpi at their printed size."
+   ],
+   [
+    "Fonts",
+    "Embed all fonts, or convert text to outlines."
+   ],
+   [
+    "Black",
+    "Text: 100% black only (C0 M0 Y0 K100). Large black areas: rich black C30 M20 Y20 K100."
+   ],
+   [
+    "Before you send",
+    "Delete template guides, hidden layers and anything not meant to print. Export without crop marks."
+   ]
+  ]
+ },
+ "notepads": {
+  "name": "Notepads",
+  "noun": "notepad",
+  "default_trim": [
+   4.25,
+   5.5
+  ],
+  "bleeds": [
+   0.0625,
+   0.125
+  ],
+  "safety": 0.0625,
+  "min_dpi": 300,
+  "blurry_dpi": 150,
+  "rules": [
+   [
+    "Finished size",
+    "As picked above."
+   ],
+   [
+    "File size with bleed",
+    "The finished size plus 1/16\" bleed on every side (1/8\" per side is also accepted)."
+   ],
+   [
+    "Bleed",
+    "Backgrounds, photos and colour that touch the edge must run past the cut line to the end of the bleed, or a thin white edge can show."
+   ],
+   [
+    "Safety line",
+    "Keep all text, logos and important details at least 1/16\" inside the cut line. More margin is safer."
+   ],
+   [
+    "File type",
+    "One print-ready PDF with 1 page: the design printed on every sheet."
+   ],
+   [
+    "Colour",
+    "CMYK only. RGB colours are converted and can shift, especially bright blues and greens."
+   ],
+   [
+    "Resolution",
+    "Photos and images at 300 dpi at their printed size."
+   ],
+   [
+    "Fonts",
+    "Embed all fonts, or convert text to outlines."
+   ],
+   [
+    "Black",
+    "Text: 100% black only (C0 M0 Y0 K100). Large black areas: rich black C30 M20 Y20 K100."
+   ],
+   [
+    "Before you send",
+    "Delete template guides, hidden layers and anything not meant to print. Export without crop marks."
+   ]
+  ]
+ },
+ "plastic-cards": {
+  "name": "Plastic Cards",
+  "noun": "card",
+  "default_trim": [
+   3.5,
+   2
+  ],
+  "bleeds": [
+   0.0625,
+   0.125
+  ],
+  "safety": 0.0625,
+  "min_dpi": 300,
+  "blurry_dpi": 150,
+  "rules": [
+   [
+    "Finished size",
+    "As picked above."
+   ],
+   [
+    "File size with bleed",
+    "The finished size plus 1/16\" bleed on every side (1/8\" per side is also accepted)."
+   ],
+   [
+    "Bleed",
+    "Backgrounds, photos and colour that touch the edge must run past the cut line to the end of the bleed, or a thin white edge can show."
+   ],
+   [
+    "Safety line",
+    "Keep all text, logos and important details at least 1/16\" inside the cut line. More margin is safer."
+   ],
+   [
+    "File type",
+    "One print-ready PDF. 1-sided = 1 page. 2-sided = 2 pages (page 1 front, page 2 back). All pages the same size and the right way up."
+   ],
+   [
+    "Colour",
+    "CMYK only. RGB colours are converted and can shift, especially bright blues and greens."
+   ],
+   [
+    "Resolution",
+    "Photos and images at 300 dpi at their printed size."
+   ],
+   [
+    "Fonts",
+    "Embed all fonts, or convert text to outlines."
+   ],
+   [
+    "Black",
+    "Text: 100% black only (C0 M0 Y0 K100). Large black areas: rich black C30 M20 Y20 K100."
+   ],
+   [
+    "Before you send",
+    "Delete template guides, hidden layers and anything not meant to print. Export without crop marks."
+   ]
+  ]
+ },
+ "window-clings": {
+  "name": "Window Clings",
+  "noun": "cling",
+  "default_trim": [
+   4,
+   6
+  ],
+  "bleeds": [
+   0.0625,
+   0.125
+  ],
+  "safety": 0.0625,
+  "min_dpi": 300,
+  "blurry_dpi": 150,
+  "rules": [
+   [
+    "Finished size",
+    "As picked above."
+   ],
+   [
+    "File size with bleed",
+    "The finished size plus 1/16\" bleed on every side (1/8\" per side is also accepted)."
+   ],
+   [
+    "Bleed",
+    "Backgrounds, photos and colour that touch the edge must run past the cut line to the end of the bleed, or a thin white edge can show."
+   ],
+   [
+    "Safety line",
+    "Keep all text, logos and important details at least 1/16\" inside the cut line. More margin is safer."
+   ],
+   [
+    "File type",
+    "One print-ready PDF with 1 page."
+   ],
+   [
+    "Colour",
+    "CMYK only. RGB colours are converted and can shift, especially bright blues and greens."
+   ],
+   [
+    "Resolution",
+    "Photos and images at 300 dpi at their printed size."
+   ],
+   [
+    "Fonts",
+    "Embed all fonts, or convert text to outlines."
+   ],
+   [
+    "Black",
+    "Text: 100% black only (C0 M0 Y0 K100). Large black areas: rich black C30 M20 Y20 K100."
+   ],
+   [
+    "Before you send",
+    "Delete template guides, hidden layers and anything not meant to print. Export without crop marks."
+   ]
+  ]
+ },
+ "magnets": {
+  "name": "Magnets",
+  "noun": "magnet",
+  "default_trim": [
+   4,
+   6
+  ],
+  "bleeds": [
+   0.0625,
+   0.125
+  ],
+  "safety": 0.0625,
+  "min_dpi": 300,
+  "blurry_dpi": 150,
+  "rules": [
+   [
+    "Finished size",
+    "As picked above. Circle, oval and custom shapes are checked by hand."
+   ],
+   [
+    "File size with bleed",
+    "The finished size plus 1/16\" bleed on every side (1/8\" per side is also accepted)."
+   ],
+   [
+    "Bleed",
+    "Backgrounds, photos and colour that touch the edge must run past the cut line to the end of the bleed, or a thin white edge can show."
+   ],
+   [
+    "Safety line",
+    "Keep all text, logos and important details at least 1/16\" inside the cut line. More margin is safer."
+   ],
+   [
+    "File type",
+    "One print-ready PDF. 1-sided = 1 page. 2-sided = 2 pages (page 1 front, page 2 back). All pages the same size and the right way up."
+   ],
+   [
+    "Colour",
+    "CMYK only. RGB colours are converted and can shift, especially bright blues and greens."
+   ],
+   [
+    "Resolution",
+    "Photos and images at 300 dpi at their printed size."
+   ],
+   [
+    "Fonts",
+    "Embed all fonts, or convert text to outlines."
+   ],
+   [
+    "Black",
+    "Text: 100% black only (C0 M0 Y0 K100). Large black areas: rich black C30 M20 Y20 K100."
+   ],
+   [
+    "Before you send",
+    "Delete template guides, hidden layers and anything not meant to print. Export without crop marks."
+   ]
+  ]
+ },
+ "posters": {
+  "name": "Posters",
+  "noun": "poster",
+  "default_trim": [
+   18,
+   24
+  ],
+  "bleeds": [
+   0.0625,
+   0.125
+  ],
+  "safety": 0.0625,
+  "min_dpi": 300,
+  "blurry_dpi": 150,
+  "rules": [
+   [
+    "Finished size",
+    "As picked above."
+   ],
+   [
+    "File size with bleed",
+    "The finished size plus 1/16\" bleed on every side (1/8\" per side is also accepted)."
+   ],
+   [
+    "Bleed",
+    "Backgrounds, photos and colour that touch the edge must run past the cut line to the end of the bleed, or a thin white edge can show."
+   ],
+   [
+    "Safety line",
+    "Keep all text, logos and important details at least 1/16\" inside the cut line. More margin is safer."
+   ],
+   [
+    "File type",
+    "One print-ready PDF. 1-sided = 1 page. 2-sided = 2 pages (page 1 front, page 2 back). All pages the same size and the right way up."
+   ],
+   [
+    "Colour",
+    "CMYK only. RGB colours are converted and can shift, especially bright blues and greens."
+   ],
+   [
+    "Resolution",
+    "Photos and images at 300 dpi at their printed size."
+   ],
+   [
+    "Fonts",
+    "Embed all fonts, or convert text to outlines."
+   ],
+   [
+    "Black",
+    "Text: 100% black only (C0 M0 Y0 K100). Large black areas: rich black C30 M20 Y20 K100."
+   ],
+   [
+    "Before you send",
+    "Delete template guides, hidden layers and anything not meant to print. Export without crop marks."
+   ]
+  ]
+ },
+ "invitations": {
+  "name": "Invitations",
+  "noun": "invitation",
+  "default_trim": [
+   5,
+   7
+  ],
+  "bleeds": [
+   0.0625,
+   0.125
+  ],
+  "safety": 0.0625,
+  "min_dpi": 300,
+  "blurry_dpi": 150,
+  "rules": [
+   [
+    "Finished size",
+    "As picked above."
+   ],
+   [
+    "File size with bleed",
+    "The finished size plus 1/16\" bleed on every side (1/8\" per side is also accepted)."
+   ],
+   [
+    "Bleed",
+    "Backgrounds, photos and colour that touch the edge must run past the cut line to the end of the bleed, or a thin white edge can show."
+   ],
+   [
+    "Safety line",
+    "Keep all text, logos and important details at least 1/16\" inside the cut line. More margin is safer."
+   ],
+   [
+    "File type",
+    "One print-ready PDF. 1-sided = 1 page. 2-sided = 2 pages (page 1 front, page 2 back). All pages the same size and the right way up."
+   ],
+   [
+    "Colour",
+    "CMYK only. RGB colours are converted and can shift, especially bright blues and greens."
+   ],
+   [
+    "Resolution",
+    "Photos and images at 300 dpi at their printed size."
+   ],
+   [
+    "Fonts",
+    "Embed all fonts, or convert text to outlines."
+   ],
+   [
+    "Black",
+    "Text: 100% black only (C0 M0 Y0 K100). Large black areas: rich black C30 M20 Y20 K100."
+   ],
+   [
+    "Before you send",
+    "Delete template guides, hidden layers and anything not meant to print. Export without crop marks."
+   ]
+  ]
+ },
+ "greeting-cards": {
+  "name": "Greeting Cards",
+  "noun": "card",
+  "default_trim": [
+   8.5,
+   5.5
+  ],
+  "bleeds": [
+   0.0625,
+   0.125
+  ],
+  "safety": 0.0625,
+  "min_dpi": 300,
+  "blurry_dpi": 150,
+  "rules": [
+   [
+    "Finished size",
+    "The flat (open) size picked above; it is folded in half after printing."
+   ],
+   [
+    "File size with bleed",
+    "The finished size plus 1/16\" bleed on every side (1/8\" per side is also accepted)."
+   ],
+   [
+    "Bleed",
+    "Backgrounds, photos and colour that touch the edge must run past the cut line to the end of the bleed, or a thin white edge can show."
+   ],
+   [
+    "Safety line",
+    "Keep all text, logos and important details at least 1/16\" inside the cut line. More margin is safer."
+   ],
+   [
+    "File type",
+    "One print-ready PDF. 1-sided = 1 page. 2-sided = 2 pages (page 1 front, page 2 back). All pages the same size and the right way up."
+   ],
+   [
+    "Colour",
+    "CMYK only. RGB colours are converted and can shift, especially bright blues and greens."
+   ],
+   [
+    "Resolution",
+    "Photos and images at 300 dpi at their printed size."
+   ],
+   [
+    "Fonts",
+    "Embed all fonts, or convert text to outlines."
+   ],
+   [
+    "Black",
+    "Text: 100% black only (C0 M0 Y0 K100). Large black areas: rich black C30 M20 Y20 K100."
+   ],
+   [
+    "Fold",
+    "Set the file up flat (open). Keep text and logos away from the fold line in the middle."
+   ],
+   [
+    "Before you send",
+    "Delete template guides, hidden layers and anything not meant to print. Export without crop marks."
+   ]
+  ]
+ },
+ "folded-business-cards": {
+  "name": "Folded Business Cards",
+  "noun": "card",
+  "default_trim": [
+   3.5,
+   4
+  ],
+  "bleeds": [
+   0.0625,
+   0.125
+  ],
+  "safety": 0.0625,
+  "min_dpi": 300,
+  "blurry_dpi": 150,
+  "rules": [
+   [
+    "Finished size",
+    "3.5\" x 4\" flat (open); it folds to 3.5\" x 2\"."
+   ],
+   [
+    "File size with bleed",
+    "The finished size plus 1/16\" bleed on every side (1/8\" per side is also accepted)."
+   ],
+   [
+    "Bleed",
+    "Backgrounds, photos and colour that touch the edge must run past the cut line to the end of the bleed, or a thin white edge can show."
+   ],
+   [
+    "Safety line",
+    "Keep all text, logos and important details at least 1/16\" inside the cut line. More margin is safer."
+   ],
+   [
+    "File type",
+    "One print-ready PDF. 1-sided = 1 page. 2-sided = 2 pages (page 1 front, page 2 back). All pages the same size and the right way up."
+   ],
+   [
+    "Colour",
+    "CMYK only. RGB colours are converted and can shift, especially bright blues and greens."
+   ],
+   [
+    "Resolution",
+    "Photos and images at 300 dpi at their printed size."
+   ],
+   [
+    "Fonts",
+    "Embed all fonts, or convert text to outlines."
+   ],
+   [
+    "Black",
+    "Text: 100% black only (C0 M0 Y0 K100). Large black areas: rich black C30 M20 Y20 K100."
+   ],
+   [
+    "Fold",
+    "Set the file up flat (open). Keep text and logos away from the fold in the middle."
+   ],
+   [
+    "Before you send",
+    "Delete template guides, hidden layers and anything not meant to print. Export without crop marks."
+   ]
+  ]
+ },
+ "tent-cards": {
+  "name": "Tent Cards",
+  "noun": "tent card",
+  "default_trim": [
+   4,
+   16.5
+  ],
+  "bleeds": [
+   0.0625,
+   0.125
+  ],
+  "safety": 0.0625,
+  "min_dpi": 300,
+  "blurry_dpi": 150,
+  "rules": [
+   [
+    "Finished size",
+    "Set up flat: 4\" x 6.25\" tent = 4\" x 16.5\" file; 5\" x 5.5\" tent = 5\" x 16.5\" file."
+   ],
+   [
+    "File size with bleed",
+    "The finished size plus 1/16\" bleed on every side (1/8\" per side is also accepted)."
+   ],
+   [
+    "Bleed",
+    "Backgrounds, photos and colour that touch the edge must run past the cut line to the end of the bleed, or a thin white edge can show."
+   ],
+   [
+    "Safety line",
+    "Keep all text, logos and important details at least 1/16\" inside the cut line. More margin is safer."
+   ],
+   [
+    "File type",
+    "One print-ready PDF with 1 page at the flat size."
+   ],
+   [
+    "Colour",
+    "CMYK only. RGB colours are converted and can shift, especially bright blues and greens."
+   ],
+   [
+    "Resolution",
+    "Photos and images at 300 dpi at their printed size."
+   ],
+   [
+    "Fonts",
+    "Embed all fonts, or convert text to outlines."
+   ],
+   [
+    "Black",
+    "Text: 100% black only (C0 M0 Y0 K100). Large black areas: rich black C30 M20 Y20 K100."
+   ],
+   [
+    "Before you send",
+    "Delete template guides, hidden layers and anything not meant to print. Export without crop marks."
+   ]
+  ],
+  "sizes": {
+   "4\" × 6.25\"": [
+    4,
+    16.5
+   ],
+   "5\" × 5.5\"": [
+    5,
+    16.5
+   ]
+  }
+ },
+ "brochures": {
+  "name": "Brochures",
+  "noun": "brochure",
+  "default_trim": [
+   11,
+   8.5
+  ],
+  "bleeds": [
+   0.0625,
+   0.125
+  ],
+  "safety": 0.0625,
+  "min_dpi": 300,
+  "blurry_dpi": 150,
+  "rules": [
+   [
+    "Finished size",
+    "The open (flat) size picked above. Folding makes it smaller."
+   ],
+   [
+    "File size with bleed",
+    "The finished size plus 1/16\" bleed on every side (1/8\" per side is also accepted)."
+   ],
+   [
+    "Bleed",
+    "Backgrounds, photos and colour that touch the edge must run past the cut line to the end of the bleed, or a thin white edge can show."
+   ],
+   [
+    "Safety line",
+    "Keep all text, logos and important details at least 1/16\" inside the cut line. More margin is safer."
+   ],
+   [
+    "File type",
+    "One print-ready PDF. 1-sided = 1 page. 2-sided = 2 pages (page 1 front, page 2 back). All pages the same size and the right way up."
+   ],
+   [
+    "Colour",
+    "CMYK only. RGB colours are converted and can shift, especially bright blues and greens."
+   ],
+   [
+    "Resolution",
+    "Photos and images at 300 dpi at their printed size."
+   ],
+   [
+    "Fonts",
+    "Embed all fonts, or convert text to outlines."
+   ],
+   [
+    "Black",
+    "Text: 100% black only (C0 M0 Y0 K100). Large black areas: rich black C30 M20 Y20 K100."
+   ],
+   [
+    "Folds",
+    "Set the file up flat (open). Keep text and logos away from the fold lines."
+   ],
+   [
+    "Before you send",
+    "Delete template guides, hidden layers and anything not meant to print. Export without crop marks."
+   ]
+  ],
+  "size_field": "Size (open)"
+ },
+ "booklets": {
+  "name": "Booklets",
+  "noun": "booklet",
+  "default_trim": [
+   8.5,
+   5.5
+  ],
+  "bleeds": [
+   0.125
+  ],
+  "bleed_optional": true,
+  "bleed_warn": true,
+  "safety": null,
+  "min_dpi": 300,
+  "blurry_dpi": 150,
+  "rules": [
+   [
+    "Finished size",
+    "As picked above: each page at the finished size (8.5\" x 5.5\" or 8.5\" x 11\")."
+   ],
+   [
+    "File size with bleed",
+    "Each page at the finished size plus 1/8\" bleed on every side where colour or photos run to the edge."
+   ],
+   [
+    "Pages",
+    "One PDF with exactly the number of pages you order, cover pages included, in reading order. Add blank pages if needed."
+   ],
+   [
+    "Spreads",
+    "Single pages only. Do not set up spreads (no reader or printer spreads)."
+   ],
+   [
+    "Safety",
+    "Keep text and logos well inside the cut and away from the spine: the more margin the better."
+   ],
+   [
+    "Colour",
+    "CMYK only."
+   ],
+   [
+    "Resolution",
+    "Photos and images at 300 dpi at their printed size."
+   ],
+   [
+    "Fonts",
+    "Embed all fonts, or convert text to outlines."
+   ],
+   [
+    "Before you send",
+    "Delete template guides and hidden layers. Export without crop marks."
+   ]
+  ],
+  "pages_field": "Pages",
+  "pages_note": "cover pages included",
+  "guide_vertical": false
+ },
+ "signs-lawn": {
+  "name": "Coroplast Signs",
+  "noun": "sign",
+  "default_trim": [
+   24,
+   18
+  ],
+  "bleeds": [
+   0.0625,
+   0.125
+  ],
+  "bleed_optional": true,
+  "bleed_warn": true,
+  "safety": 0.25,
+  "safety_by_size": {
+   "12x18": 0.0625,
+   "18x24": 0.0625,
+   "24x36": 0.0625
+  },
+  "min_dpi": 300,
+  "blurry_dpi": 150,
+  "rules": [
+   [
+    "Finished size",
+    "As picked above."
+   ],
+   [
+    "File size with bleed",
+    "The finished size plus 1/16\" bleed on every side. A file without bleed is flagged for you to review: colour or photos that run to the edge may show a thin white edge."
+   ],
+   [
+    "Safety line",
+    "Keep text and logos at least 1/4\" inside the cut line (12\" x 18\", 18\" x 24\", 24\" x 36\": 1/16\"). More margin is safer."
+   ],
+   [
+    "File type",
+    "One print-ready PDF, one page per printed side, at the finished size."
+   ],
+   [
+    "Colour",
+    "CMYK only. RGB colours are converted and can shift."
+   ],
+   [
+    "Resolution",
+    "Photos and images at 300 dpi at their printed size."
+   ],
+   [
+    "Fonts",
+    "Embed all fonts, or convert text to outlines."
+   ],
+   [
+    "Grommets",
+    "If you order grommets, keep text and logos out of the outer 3\" where they may be placed."
+   ],
+   [
+    "Scale",
+    "Rigid signs may be printed at 99.4% of full size to fit cut marks, so keep important details away from the edges."
+   ],
+   [
+    "Before you send",
+    "Delete template guides and hidden layers. Export without crop marks."
+   ]
+  ]
+ },
+ "foam-board": {
+  "name": "Foam Board Signs",
+  "noun": "sign",
+  "default_trim": [
+   24,
+   36
+  ],
+  "bleeds": [
+   0.0625,
+   0.125
+  ],
+  "bleed_optional": true,
+  "bleed_warn": true,
+  "safety": 0.25,
+  "safety_by_size": {
+   "12x18": 0.0625,
+   "18x24": 0.0625,
+   "24x36": 0.0625
+  },
+  "min_dpi": 300,
+  "blurry_dpi": 150,
+  "rules": [
+   [
+    "Finished size",
+    "As picked above."
+   ],
+   [
+    "File size with bleed",
+    "The finished size plus 1/16\" bleed on every side. A file without bleed is flagged for you to review: colour or photos that run to the edge may show a thin white edge."
+   ],
+   [
+    "Safety line",
+    "Keep text and logos at least 1/4\" inside the cut line (12\" x 18\", 18\" x 24\", 24\" x 36\": 1/16\"). More margin is safer."
+   ],
+   [
+    "File type",
+    "One print-ready PDF, one page per printed side, at the finished size."
+   ],
+   [
+    "Colour",
+    "CMYK only. RGB colours are converted and can shift."
+   ],
+   [
+    "Resolution",
+    "Photos and images at 300 dpi at their printed size."
+   ],
+   [
+    "Fonts",
+    "Embed all fonts, or convert text to outlines."
+   ],
+   [
+    "Grommets",
+    "If you order grommets, keep text and logos out of the outer 3\" where they may be placed."
+   ],
+   [
+    "Scale",
+    "Rigid signs may be printed at 99.4% of full size to fit cut marks, so keep important details away from the edges."
+   ],
+   [
+    "Before you send",
+    "Delete template guides and hidden layers. Export without crop marks."
+   ]
+  ]
+ },
+ "pvc-signs": {
+  "name": "PVC Signs",
+  "noun": "sign",
+  "default_trim": [
+   24,
+   36
+  ],
+  "bleeds": [
+   0.0625,
+   0.125
+  ],
+  "bleed_optional": true,
+  "bleed_warn": true,
+  "safety": 0.25,
+  "safety_by_size": {
+   "12x18": 0.0625,
+   "18x24": 0.0625,
+   "24x36": 0.0625
+  },
+  "min_dpi": 300,
+  "blurry_dpi": 150,
+  "rules": [
+   [
+    "Finished size",
+    "As picked above."
+   ],
+   [
+    "File size with bleed",
+    "The finished size plus 1/16\" bleed on every side. A file without bleed is flagged for you to review: colour or photos that run to the edge may show a thin white edge."
+   ],
+   [
+    "Safety line",
+    "Keep text and logos at least 1/4\" inside the cut line (12\" x 18\", 18\" x 24\", 24\" x 36\": 1/16\"). More margin is safer."
+   ],
+   [
+    "File type",
+    "One print-ready PDF, one page per printed side, at the finished size."
+   ],
+   [
+    "Colour",
+    "CMYK only. RGB colours are converted and can shift."
+   ],
+   [
+    "Resolution",
+    "Photos and images at 300 dpi at their printed size."
+   ],
+   [
+    "Fonts",
+    "Embed all fonts, or convert text to outlines."
+   ],
+   [
+    "Grommets",
+    "If you order grommets, keep text and logos out of the outer 3\" where they may be placed."
+   ],
+   [
+    "Scale",
+    "Rigid signs may be printed at 99.4% of full size to fit cut marks, so keep important details away from the edges."
+   ],
+   [
+    "Before you send",
+    "Delete template guides and hidden layers. Export without crop marks."
+   ]
+  ]
+ },
+ "styrene-signs": {
+  "name": "Styrene Signs",
+  "noun": "sign",
+  "default_trim": [
+   24,
+   36
+  ],
+  "bleeds": [
+   0.0625,
+   0.125
+  ],
+  "bleed_optional": true,
+  "bleed_warn": true,
+  "safety": 0.25,
+  "safety_by_size": {
+   "12x18": 0.0625,
+   "18x24": 0.0625,
+   "24x36": 0.0625
+  },
+  "min_dpi": 300,
+  "blurry_dpi": 150,
+  "rules": [
+   [
+    "Finished size",
+    "As picked above."
+   ],
+   [
+    "File size with bleed",
+    "The finished size plus 1/16\" bleed on every side. A file without bleed is flagged for you to review: colour or photos that run to the edge may show a thin white edge."
+   ],
+   [
+    "Safety line",
+    "Keep text and logos at least 1/4\" inside the cut line (12\" x 18\", 18\" x 24\", 24\" x 36\": 1/16\"). More margin is safer."
+   ],
+   [
+    "File type",
+    "One print-ready PDF, one page per printed side, at the finished size."
+   ],
+   [
+    "Colour",
+    "CMYK only. RGB colours are converted and can shift."
+   ],
+   [
+    "Resolution",
+    "Photos and images at 300 dpi at their printed size."
+   ],
+   [
+    "Fonts",
+    "Embed all fonts, or convert text to outlines."
+   ],
+   [
+    "Grommets",
+    "If you order grommets, keep text and logos out of the outer 3\" where they may be placed."
+   ],
+   [
+    "Scale",
+    "Rigid signs may be printed at 99.4% of full size to fit cut marks, so keep important details away from the edges."
+   ],
+   [
+    "Before you send",
+    "Delete template guides and hidden layers. Export without crop marks."
+   ]
+  ]
+ },
+ "display-board": {
+  "name": "Display Board",
+  "noun": "sign",
+  "default_trim": [
+   24,
+   36
+  ],
+  "bleeds": [
+   0.0625,
+   0.125
+  ],
+  "bleed_optional": true,
+  "bleed_warn": true,
+  "safety": 0.25,
+  "safety_by_size": {
+   "12x18": 0.0625,
+   "18x24": 0.0625,
+   "24x36": 0.0625
+  },
+  "min_dpi": 300,
+  "blurry_dpi": 150,
+  "rules": [
+   [
+    "Finished size",
+    "As picked above."
+   ],
+   [
+    "File size with bleed",
+    "The finished size plus 1/16\" bleed on every side. A file without bleed is flagged for you to review: colour or photos that run to the edge may show a thin white edge."
+   ],
+   [
+    "Safety line",
+    "Keep text and logos at least 1/4\" inside the cut line (12\" x 18\", 18\" x 24\", 24\" x 36\": 1/16\"). More margin is safer."
+   ],
+   [
+    "File type",
+    "One print-ready PDF, one page per printed side, at the finished size."
+   ],
+   [
+    "Colour",
+    "CMYK only. RGB colours are converted and can shift."
+   ],
+   [
+    "Resolution",
+    "Photos and images at 300 dpi at their printed size."
+   ],
+   [
+    "Fonts",
+    "Embed all fonts, or convert text to outlines."
+   ],
+   [
+    "Grommets",
+    "If you order grommets, keep text and logos out of the outer 3\" where they may be placed."
+   ],
+   [
+    "Scale",
+    "Rigid signs may be printed at 99.4% of full size to fit cut marks, so keep important details away from the edges."
+   ],
+   [
+    "Before you send",
+    "Delete template guides and hidden layers. Export without crop marks."
+   ]
+  ]
+ },
+ "vinyl-banners": {
+  "name": "Vinyl Banners",
+  "noun": "banner",
+  "default_trim": [
+   72,
+   36
+  ],
+  "bleeds": [
+   0.0625,
+   0.125
+  ],
+  "bleed_optional": true,
+  "safety": 0.25,
+  "safety_by_size": {
+   "24x36": 0.0625
+  },
+  "min_dpi": 300,
+  "blurry_dpi": 150,
+  "rules": [
+   [
+    "Finished size",
+    "As picked above."
+   ],
+   [
+    "File size",
+    "The finished size. Bleed is not required, but recommended if colour runs to the edge: add 1/16\" on every side."
+   ],
+   [
+    "Safety line",
+    "Keep text and logos at least 1/4\" inside the cut line (24\" x 36\": 1/16\"). More margin is safer."
+   ],
+   [
+    "File type",
+    "One print-ready PDF, one page per printed side, at the finished size."
+   ],
+   [
+    "Colour",
+    "CMYK only. RGB colours are converted and can shift."
+   ],
+   [
+    "Resolution",
+    "Photos and images at 300 dpi at their printed size."
+   ],
+   [
+    "Fonts",
+    "Embed all fonts, or convert text to outlines."
+   ],
+   [
+    "Grommets",
+    "If you order grommets, keep text and logos out of the outer 3\" where they may be placed."
+   ],
+   [
+    "Scale",
+    "Rigid signs may be printed at 99.4% of full size to fit cut marks, so keep important details away from the edges."
+   ],
+   [
+    "Before you send",
+    "Delete template guides and hidden layers. Export without crop marks."
+   ]
+  ],
+  "pages": [
+   1
+  ]
+ },
+ "adhesive-vinyl": {
+  "name": "Adhesive Vinyl",
+  "noun": "graphic",
+  "default_trim": [
+   24,
+   36
+  ],
+  "bleeds": [
+   0.0625,
+   0.125
+  ],
+  "bleed_optional": true,
+  "safety": 0.25,
+  "safety_by_size": {
+   "24x36": 0.0625
+  },
+  "min_dpi": 300,
+  "blurry_dpi": 150,
+  "rules": [
+   [
+    "Finished size",
+    "As picked above."
+   ],
+   [
+    "File size",
+    "The finished size. Bleed is not required, but recommended if colour runs to the edge: add 1/16\" on every side."
+   ],
+   [
+    "Safety line",
+    "Keep text and logos at least 1/4\" inside the cut line (24\" x 36\": 1/16\"). More margin is safer."
+   ],
+   [
+    "File type",
+    "One print-ready PDF, one page per printed side, at the finished size."
+   ],
+   [
+    "Colour",
+    "CMYK only. RGB colours are converted and can shift."
+   ],
+   [
+    "Resolution",
+    "Photos and images at 300 dpi at their printed size."
+   ],
+   [
+    "Fonts",
+    "Embed all fonts, or convert text to outlines."
+   ],
+   [
+    "Grommets",
+    "If you order grommets, keep text and logos out of the outer 3\" where they may be placed."
+   ],
+   [
+    "Scale",
+    "Rigid signs may be printed at 99.4% of full size to fit cut marks, so keep important details away from the edges."
+   ],
+   [
+    "Before you send",
+    "Delete template guides and hidden layers. Export without crop marks."
+   ]
+  ]
+ },
+ "large-format-posters": {
+  "name": "Large Format Posters",
+  "noun": "poster",
+  "default_trim": [
+   24,
+   36
+  ],
+  "bleeds": [
+   0.0625,
+   0.125
+  ],
+  "bleed_optional": true,
+  "safety": 0.25,
+  "safety_by_size": {
+   "22x28": 0.0625,
+   "24x36": 0.0625
+  },
+  "min_dpi": 300,
+  "blurry_dpi": 150,
+  "rules": [
+   [
+    "Finished size",
+    "As picked above."
+   ],
+   [
+    "File size",
+    "The finished size. Bleed is not required, but recommended if colour runs to the edge: add 1/16\" on every side."
+   ],
+   [
+    "Safety line",
+    "Keep text and logos at least 1/4\" inside the cut line (22\" x 28\", 24\" x 36\": 1/16\"). More margin is safer."
+   ],
+   [
+    "File type",
+    "One print-ready PDF, one page per printed side, at the finished size."
+   ],
+   [
+    "Colour",
+    "CMYK only. RGB colours are converted and can shift."
+   ],
+   [
+    "Resolution",
+    "Photos and images at 300 dpi at their printed size."
+   ],
+   [
+    "Fonts",
+    "Embed all fonts, or convert text to outlines."
+   ],
+   [
+    "Grommets",
+    "If you order grommets, keep text and logos out of the outer 3\" where they may be placed."
+   ],
+   [
+    "Scale",
+    "Rigid signs may be printed at 99.4% of full size to fit cut marks, so keep important details away from the edges."
+   ],
+   [
+    "Before you send",
+    "Delete template guides and hidden layers. Export without crop marks."
+   ]
+  ],
+  "pages": [
+   1
+  ]
+ },
+ "window-graphics": {
+  "name": "Window Graphics",
+  "noun": "graphic",
+  "default_trim": [
+   24,
+   36
+  ],
+  "bleeds": [
+   0.0625,
+   0.125
+  ],
+  "bleed_optional": true,
+  "safety": null,
+  "min_dpi": 300,
+  "blurry_dpi": 150,
+  "rules": [
+   [
+    "Finished size",
+    "As picked above."
+   ],
+   [
+    "File size",
+    "The finished size. Bleed is not required, but recommended if colour runs to the edge: add 1/16\" on every side."
+   ],
+   [
+    "Safety",
+    "Keep text and logos well inside the edges: the more margin the better."
+   ],
+   [
+    "File type",
+    "One print-ready PDF, one page per printed side, at the finished size."
+   ],
+   [
+    "Colour",
+    "CMYK only. RGB colours are converted and can shift."
+   ],
+   [
+    "Resolution",
+    "Photos and images at 300 dpi at their printed size."
+   ],
+   [
+    "Fonts",
+    "Embed all fonts, or convert text to outlines."
+   ],
+   [
+    "Grommets",
+    "If you order grommets, keep text and logos out of the outer 3\" where they may be placed."
+   ],
+   [
+    "Scale",
+    "Rigid signs may be printed at 99.4% of full size to fit cut marks, so keep important details away from the edges."
+   ],
+   [
+    "Before you send",
+    "Delete template guides and hidden layers. Export without crop marks."
+   ]
+  ]
+ },
+ "xframe-banners": {
+  "name": "X-Frame Banners",
+  "noun": "banner",
+  "default_trim": [
+   23.6,
+   63
+  ],
+  "bleeds": [
+   0.0625,
+   0.125
+  ],
+  "bleed_optional": true,
+  "safety": 0.25,
+  "min_dpi": 300,
+  "blurry_dpi": 150,
+  "rules": [
+   [
+    "Finished size",
+    "23.6\" x 63\"."
+   ],
+   [
+    "File size",
+    "The finished size. Bleed is not required, but recommended if colour runs to the edge: add 1/16\" on every side."
+   ],
+   [
+    "Safety line",
+    "Keep text and logos at least 1/4\" inside the cut line. More margin is safer."
+   ],
+   [
+    "File type",
+    "One print-ready PDF, one page per printed side, at the finished size."
+   ],
+   [
+    "Colour",
+    "CMYK only. RGB colours are converted and can shift."
+   ],
+   [
+    "Resolution",
+    "Photos and images at 300 dpi at their printed size."
+   ],
+   [
+    "Fonts",
+    "Embed all fonts, or convert text to outlines."
+   ],
+   [
+    "Grommets",
+    "If you order grommets, keep text and logos out of the outer 3\" where they may be placed."
+   ],
+   [
+    "Scale",
+    "Rigid signs may be printed at 99.4% of full size to fit cut marks, so keep important details away from the edges."
+   ],
+   [
+    "Before you send",
+    "Delete template guides and hidden layers. Export without crop marks."
+   ]
+  ],
+  "pages": [
+   1
+  ]
+ },
+ "aframe-signs": {
+  "name": "A-Frame Signs",
+  "noun": "sign",
+  "default_trim": [
+   24,
+   36
+  ],
+  "bleeds": [
+   0.0625,
+   0.125
+  ],
+  "bleed_optional": true,
+  "safety": 0.5,
+  "safety_by_size": {
+   "18x24": 1.0,
+   "24x36": 0.5
+  },
+  "min_dpi": 300,
+  "blurry_dpi": 150,
+  "rules": [
+   [
+    "Finished size",
+    "As picked above (width x height)."
+   ],
+   [
+    "File size",
+    "The finished size. Bleed is not required, but recommended if colour runs to the edge: add 1/16\" on every side."
+   ],
+   [
+    "Safety line",
+    "The stand covers the outer edge: keep text and logos at least 1/2\" inside the cut line (24\" x 18\": 1\")."
+   ],
+   [
+    "File type",
+    "One PDF: 1 page if both sides are the same, 2 pages if they differ (for directional arrows, one arrow pointing each way)."
+   ],
+   [
+    "Colour",
+    "CMYK only. RGB colours are converted and can shift."
+   ],
+   [
+    "Resolution",
+    "Photos and images at 300 dpi at their printed size."
+   ],
+   [
+    "Fonts",
+    "Embed all fonts, or convert text to outlines."
+   ],
+   [
+    "Grommets",
+    "If you order grommets, keep text and logos out of the outer 3\" where they may be placed."
+   ],
+   [
+    "Scale",
+    "Rigid signs may be printed at 99.4% of full size to fit cut marks, so keep important details away from the edges."
+   ],
+   [
+    "Before you send",
+    "Delete template guides and hidden layers. Export without crop marks."
+   ]
+  ],
+  "pages": [
+   1,
+   2
+  ]
+ },
+ "car-magnets": {
+  "name": "Car Magnets",
+  "noun": "magnet",
+  "default_trim": [
+   12,
+   18
+  ],
+  "bleeds": [
+   0.0625,
+   0.125
+  ],
+  "bleed_optional": true,
+  "safety": 0.25,
+  "safety_by_size": {
+   "9x9": 0.3125,
+   "9x12": 0.3125,
+   "9x18": 0.3125,
+   "9x24": 0.3125,
+   "24x24": 0.3125
+  },
+  "min_dpi": 300,
+  "blurry_dpi": 150,
+  "rules": [
+   [
+    "Finished size",
+    "As picked above. Rounded corners are checked by hand."
+   ],
+   [
+    "File size",
+    "The finished size. Bleed is not required, but recommended if colour runs to the edge: add 1/16\" on every side."
+   ],
+   [
+    "Safety line",
+    "Keep text and logos at least 1/4\" inside the cut line (9\" wide sizes and 24\" x 24\": 5/16\"). More margin is safer."
+   ],
+   [
+    "File type",
+    "One print-ready PDF, one page per printed side, at the finished size."
+   ],
+   [
+    "Colour",
+    "CMYK only. RGB colours are converted and can shift."
+   ],
+   [
+    "Resolution",
+    "Photos and images at 300 dpi at their printed size."
+   ],
+   [
+    "Fonts",
+    "Embed all fonts, or convert text to outlines."
+   ],
+   [
+    "Grommets",
+    "If you order grommets, keep text and logos out of the outer 3\" where they may be placed."
+   ],
+   [
+    "Scale",
+    "Rigid signs may be printed at 99.4% of full size to fit cut marks, so keep important details away from the edges."
+   ],
+   [
+    "Before you send",
+    "Delete template guides and hidden layers. Export without crop marks."
+   ]
+  ],
+  "pages": [
+   1
+  ]
+ }
+}

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Print File Checker: bleed, resolution, safe zone, colour | Reliable Sources</title>
+<meta name="description" content="Free print file checker. Drop in your PDF and see in seconds if the bleed, size, resolution, safe zone, colours and fonts are ready to print. Your file never leaves your computer.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>Is my print file ready?</h1>
+  <p>Free checker for business cards, flyers, postcards, posters, signs and banners. It checks bleed, size, resolution, safe zone, colour and fonts in seconds.</p>
+  <p class="private">🔒 Your file never leaves your computer: the check runs entirely in your browser.</p>
+</header>
+
+<main>
+  <section class="card">
+    <h2>1. What are you printing?</h2>
+    <div class="row">
+      <label>Product <select id="product"></select></label>
+    </div>
+    <div class="row">
+      <label>Width (in) <input id="w" type="number" step="0.001" min="0.5" inputmode="decimal"></label>
+      <label>Height (in) <input id="h" type="number" step="0.001" min="0.5" inputmode="decimal"></label>
+      <label id="sidesBox">Sides <select id="sides"><option value="1-sided">1-sided</option><option value="2-sided">2-sided</option></select></label>
+      <label id="pagesBox" hidden>Pages <input id="pages" type="number" step="4" min="8" value="8"></label>
+      <label id="cornersBox" class="check" hidden><input id="corners" type="checkbox"> Rounded corners</label>
+    </div>
+    <p class="hint" id="label"></p>
+  </section>
+
+  <section class="card">
+    <h2>2. Drop in your file</h2>
+    <label class="drop" id="drop">
+      <input id="file" type="file" accept="application/pdf,.pdf">
+      <span><b>Choose a PDF</b> or drag it here</span>
+      <small>For 2 sides: front on page 1, back on page 2.</small>
+    </label>
+    <div id="out" aria-live="polite"></div>
+  </section>
+
+  <section class="card rules">
+    <h2>What we check for this product</h2>
+    <dl id="rules"></dl>
+  </section>
+</main>
+
+<footer>
+  <p>Made by <a href="https://reliable-sources.ca/">Reliable Sources</a>, a print shop in Toronto. Want a person to look at your file, or want it printed? Email <a href="mailto:rs@reliable-sources.ca">rs@reliable-sources.ca</a>. Free file check, reply within 2 hours (8 AM to 10 PM Eastern).</p>
+  <p class="small">Results are guidance, not a guarantee: always look over your proof before printing. PDF reading by <a href="https://mozilla.github.io/pdf.js/">PDF.js</a> (Apache 2.0). <a href="https://github.com/">Source on GitHub</a>.</p>
+</footer>
+<script src="assets/js/art-check.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
